@@ -1,0 +1,16 @@
+{
+  "resourceName": "s3c48450a5",
+  "policyUUID": "c48450a5",
+  "bucketName": "projectboardsca9aa686f9f543118b5e9f98d0dc785f",
+  "storageAccess": "authAndGuest",
+  "guestAccess": [
+    "READ"
+  ],
+  "authAccess": [
+    "CREATE_AND_UPDATE",
+    "READ",
+    "DELETE"
+  ],
+  "triggerFunction": "NONE",
+  "groupAccess": {}
+}
